@@ -1,0 +1,1 @@
+CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE_SSL_DATABASE="postgres://your_username:your_password@yourhost.db.ondigitalocean.com:25060/yourdatabase"
